@@ -7,7 +7,7 @@ from fastapi.responses import StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
-from app.agents import client, MODEL, SYSTEM, run_agent
+from app.agents import client, MODEL, run_agent
 from app.store import short_salary, VACANCIES, RESUME
 
 app = FastAPI()
