@@ -16,7 +16,7 @@ Work in progress: the backend is being built over the course.
 
 For now the server only serves the interface: the page opens, but the lists are empty and the chat doesn't respond.
 
-The interface and data are in Russian.
+The interface and data are in English.
 
 ## Getting started
 

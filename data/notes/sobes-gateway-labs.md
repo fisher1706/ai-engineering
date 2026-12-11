@@ -1,13 +1,13 @@
-# Собес: Гейтвей Лабс, Go-разработчик (AI-инфраструктура)
+# Interview: Gateway Labs, Go Developer (AI Infrastructure)
 
-Технический этап, 1 час 20 минут.
+Technical round, 1 hour 20 minutes.
 
-Вопросы:
-- Как проксировать стриминг ответа LLM через Go-сервис: SSE, http.Flusher, отмена через context, если клиент ушёл.
-- Как считать токены и деньги по командам, если ответ приходит стримом. Usage приходит в конце стрима, пишем в Kafka и агрегируем.
-- Ретраи к провайдеру: какие ошибки повторять (429, 5xx), какие нет (400), экспоненциальная задержка с джиттером.
-- Rate limiter: token bucket в Redis.
+Questions:
+- How to proxy a streaming LLM response through a Go service: SSE, http.Flusher, cancellation via context if the client disconnects.
+- How to track tokens and cost per team when the response is streamed. Usage arrives at the end of the stream; we write it to Kafka and aggregate.
+- Retries to the provider: which errors to retry (429, 5xx), which not to (400), exponential backoff with jitter.
+- Rate limiter: token bucket in Redis.
 
-Лайвкодинг: worker pool на Go, который ограничивает число одновременных запросов к LLM API.
+Live coding: a worker pool in Go that limits the number of concurrent requests to an LLM API.
 
-Итог: финал на следующей неделе.
+Outcome: final round next week.

@@ -1,14 +1,14 @@
 # Interview: Global Routing Platform, Senior AI Engineer (screening)
 
-30 минут с рекрутером на английском, потом 1 час технического интервью.
+30 minutes with a recruiter in English, then a 1-hour technical interview.
 
-Рекрутер спрашивал: часовой пояс, когда могу начать, ожидания по деньгам в долларах, опыт работы с распределёнными командами.
+The recruiter asked about: time zone, when I can start, salary expectations in dollars, experience working with distributed teams.
 
-Технические вопросы:
-- How would you design an MCP server on top of our REST API? Говорил про авторизацию, rate limits, понятные описания инструментов.
-- How do you evaluate a RAG system? Recall на наборе вопросов, проверка цитат, LLM-as-judge для полноты ответа.
-- Human-in-the-loop: когда агент должен спросить человека. Ответ: перед необратимыми действиями — оплата, удаление, отправка писем клиенту.
+Technical questions:
+- How would you design an MCP server on top of our REST API? I talked about authorization, rate limits, and clear tool descriptions.
+- How do you evaluate a RAG system? Recall on a set of questions, citation checks, LLM-as-judge for answer completeness.
+- Human-in-the-loop: when an agent should ask a human. Answer: before irreversible actions — payments, deletions, sending emails to a client.
 
-Сложность: английский. Технически всё знал, но долго подбирал слова. Совет себе: заранее проговорить вслух 5 историй о своих проектах на английском.
+Difficulty: English. I knew everything technically, but took a long time to find the right words. Note to self: rehearse 5 stories about my projects out loud in English beforehand.
 
-Итог: ждём фидбек.
+Outcome: waiting for feedback.

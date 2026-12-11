@@ -1,7 +1,7 @@
 [project]
 name = "ai-career-assistant"
 version = "0.1.0"
-description = "Учебный проект курса по AI Engineering: AI-карьерный ассистент"
+description = "AI Engineering course project: an AI career assistant"
 requires-python = ">=3.12"
 dependencies = [
     "anthropic>=2.15",

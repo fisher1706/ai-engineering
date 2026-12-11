@@ -21,7 +21,7 @@ MODEL = os.environ["MODEL"]
 SYSTEM = """
 You are a career assistant for a developer. You help people find IT jobs:
 research job postings, prepare for interviews, and write cover letters.
-Write in Russian, be brief and to the point.
+Always write in English, be brief and to the point.
 """
 
 
@@ -68,7 +68,8 @@ def list_vacancies():
 
 def short_salary(v: dict) -> str:
     sign = {"RUB": "₽", "USD": "$", "EUR": "€"}[v["currency"]]
-    return f"{v["salary_from"]:,} - {v["salary_to"]:,} {sign}".replace(",", " ")
+    salary = f"{v["salary_from"]:,} - {v["salary_to"]:,} {sign}"
+    return salary.replace(",", " ")
 
 
 @app.get("/api/vacancies/{vacancy_id}")
@@ -109,8 +110,12 @@ class AnalyzeRequest(BaseModel):
 def analyze_vacancy(req: AnalyzeRequest) -> VacancyAnalysis | None:
     messages: list[MessageParam] = [{
         "role": "user",
-        "content": "Analyze the job posting and compare it with the resume. Assign a score—please be honest in your assessment.\n\n"
-                   f"<vacancy>\n{req.text}\n</vacancy>\n\n<resume>\n{RESUME}\n</resume>",
+        "content": (
+            "Analyze the job posting and compare it with the resume. "
+            "Assign a score—please be honest in your assessment.\n\n"
+            f"<vacancy>\n{req.text}\n</vacancy>\n\n"
+            f"<resume>\n{RESUME}\n</resume>"
+        ),
     }]
     response = client.messages.parse(
         model=MODEL,

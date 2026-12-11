@@ -1,13 +1,13 @@
-# Собес: Маркет-Онлайн, Python-разработчик в команду AI-ассистента
+# Interview: Market-Online, Python Developer, AI Assistant Team
 
-Два этапа: технический и знакомство с командой.
+Two rounds: technical and meeting the team.
 
-Технический:
-- Как защитить ассистента от prompt injection. Говорил: разделять инструкции и данные, не давать модели инструментов с лишними правами, проверять аргументы инструментов в коде, подтверждение пользователя перед опасными действиями.
-- Как снизить стоимость. Кэш одинаковых запросов, маленькая модель для простых вопросов, обрезать историю диалога.
-- asyncio: чем корутина отличается от потока.
-- Redis: как сделать rate limit на пользователя.
+Technical:
+- How to protect an assistant from prompt injection. I said: separate instructions from data, don't give the model tools with excessive permissions, validate tool arguments in code, require user confirmation before dangerous actions.
+- How to reduce cost. Cache identical requests, use a small model for simple questions, trim the conversation history.
+- asyncio: how a coroutine differs from a thread.
+- Redis: how to implement a per-user rate limit.
 
-Задача на системный дизайн: ассистент поддержки на 10 000 диалогов в час. Обсуждали очередь, стриминг, таймауты к LLM API, фолбэк на оператора.
+System design task: a support assistant handling 10,000 conversations per hour. We discussed a queue, streaming, timeouts for the LLM API, and fallback to a human operator.
 
-Итог: оффер 230 000 ₽. Думаю.
+Outcome: offer of ₽230,000. Thinking it over.

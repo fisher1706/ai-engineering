@@ -1,11 +1,11 @@
-# Собес: Скоринг Тех, AI Product Engineer
+# Interview: Scoring Tech, AI Product Engineer
 
-Технический этап, 1,5 часа.
+Technical round, 1.5 hours.
 
-Вопросы:
-- Как достать данные из скана паспорта и справки о доходах в структурированный вид. Structured output по JSON-схеме и валидация полей в коде.
-- Что такое галлюцинации и как с ними бороться в финтехе. Отвечать только по документам, требовать цитаты, при неуверенности отдавать человеку.
-- Как бы вы мерили качество извлечения. Размеченный набор документов, точность по каждому полю.
-- Температура: зачем её снижать.
+Questions:
+- How to extract data from a scanned passport and an income certificate into a structured form. Structured output with a JSON schema and field validation in code.
+- What hallucinations are and how to deal with them in fintech. Answer only from the documents, require citations, hand off to a human when unsure.
+- How would you measure extraction quality. A labeled set of documents, accuracy for each field.
+- Temperature: why lower it.
 
-Итог: отказ, хотели больше опыта в финтехе. Но сказали, что по LLM-части ответы сильные.
+Outcome: rejected, they wanted more fintech experience. But they said my answers on the LLM part were strong.

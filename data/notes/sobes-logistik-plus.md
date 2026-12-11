@@ -1,13 +1,13 @@
-# Собес: Логистик Плюс, AI-инженер (технический этап)
+# Interview: Logistic Plus, AI Engineer (technical round)
 
-Длился 1,5 часа, два интервьюера: тимлид и AI-инженер.
+Lasted 1.5 hours, two interviewers: the team lead and an AI engineer.
 
-Что спрашивали:
-- Чем tool calling отличается от просьбы модели «верни JSON с названием функции». Ответ: модели обучены на формат инструментов, API валидирует имя инструмента, а аргументы приходят отдельным блоком.
-- Как сделать, чтобы агент не зациклился. Говорил про лимит шагов и таймаут на весь запуск.
-- Как выбрать размер чанка для RAG. Сказал: зависит от документов, начинать с 500–800 токенов с перекрытием, дальше мерить на тестовых вопросах.
-- Что делать, если ответы стали хуже после правки промпта. Нужен набор тестовых вопросов и прогон до и после.
+What they asked:
+- How tool calling differs from asking the model to "return JSON with the function name". Answer: models are trained on the tool format, the API validates the tool name, and the arguments arrive in a separate block.
+- How to keep an agent from getting stuck in a loop. I talked about a step limit and a timeout for the whole run.
+- How to choose a chunk size for RAG. I said: it depends on the documents; start with 500–800 tokens with overlap, then measure on test questions.
+- What to do if answers got worse after a prompt change. You need a set of test questions and a run before and after.
 
-Лайвкодинг: написать функцию, которая вызывает LLM и повторяет запрос при ошибке 429 с экспоненциальной задержкой.
+Live coding: write a function that calls an LLM and retries the request on a 429 error with exponential backoff.
 
-Итог: позвали на финал. Фидбек: хорошо по RAG, слабо по стоимости — не смог прикинуть, сколько стоит 1000 диалогов.
+Outcome: invited to the final round. Feedback: strong on RAG, weak on cost — I couldn't estimate how much 1,000 conversations would cost.

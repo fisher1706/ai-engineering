@@ -1,14 +1,14 @@
-# Собес: ПэйФлоу, Go-разработчик Middle
+# Interview: PayFlow, Go Developer (Middle)
 
-Первый технический этап, 1 час.
+First technical round, 1 hour.
 
-Вопросы:
-- Что будет, если читать из закрытого канала. Ответ: получим нулевое значение и ok=false.
-- Как устроен мьютекс и чем RWMutex лучше.
-- Зачем context и как отменить запрос к базе по таймауту.
-- Уровни изоляции транзакций в PostgreSQL, что такое фантомное чтение.
-- Как сделать идемпотентный платёж: ключ идемпотентности и уникальный индекс.
+Questions:
+- What happens if you read from a closed channel. Answer: you get the zero value and ok=false.
+- How a mutex works and when RWMutex is better.
+- What context is for and how to cancel a database query on timeout.
+- Transaction isolation levels in PostgreSQL, what a phantom read is.
+- How to make a payment idempotent: an idempotency key and a unique index.
 
-Задача: найти гонку в коде с картой и горутинами, починить через mutex.
+Task: find a race condition in code with a map and goroutines, fix it with a mutex.
 
-Итог: отказ. Причина: плавал в транзакциях и индексах. Надо повторить: B-tree, составные индексы, EXPLAIN.
+Outcome: rejected. Reason: I was shaky on transactions and indexes. Need to review: B-tree, composite indexes, EXPLAIN.
