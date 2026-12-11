@@ -1,33 +1,14 @@
 import json
-import os
 
-from anthropic import Anthropic, APIError
+from anthropic import APIError
 from anthropic.types import MessageParam
-from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
-from pathlib import Path
 
-
-load_dotenv()
-
-
-client = Anthropic(max_retries=3)
-
-MODEL = os.environ["MODEL"]
-
-SYSTEM = """
-You are a career assistant for a developer. You help people find IT jobs:
-research job postings, prepare for interviews, and write cover letters.
-Always write in English, be brief and to the point.
-"""
-
-
-DATA = Path("data")
-VACANCIES = json.loads((DATA / "vacancies.json").read_text(encoding="utf-8"))
-RESUME = (DATA / "resume.md").read_text(encoding="utf-8")
+from app.agents import client, MODEL, SYSTEM, run_agent
+from app.store import short_salary, VACANCIES, RESUME
 
 app = FastAPI()
 
@@ -41,16 +22,10 @@ def event(data: dict) -> str:
 def chat(req: ChatRequest):
     def events():
         try:
-            with client.messages.stream(
-                model=MODEL,
-                max_tokens=1024,
-                system=SYSTEM,
-                messages=req.messages,
-            ) as stream:
-                for text in stream.text_stream:
-                    yield event({"type": "text", "text": text})
+            for e in run_agent(req.messages):
+                yield event(e)
         except APIError as e:
-            yield event({"type": "error", "message": e.message})
+            yield event({"type": "error", "message": str(e.message)})
         yield event({"type": "done"})
     return StreamingResponse(events(), media_type="text/event-stream")
 
@@ -65,11 +40,6 @@ def list_vacancies():
          "format": v["format"],
          "salary": short_salary(v)} for v in VACANCIES
     ]
-
-def short_salary(v: dict) -> str:
-    sign = {"RUB": "₽", "USD": "$", "EUR": "€"}[v["currency"]]
-    salary = f"{v["salary_from"]:,} - {v["salary_to"]:,} {sign}"
-    return salary.replace(",", " ")
 
 
 @app.get("/api/vacancies/{vacancy_id}")

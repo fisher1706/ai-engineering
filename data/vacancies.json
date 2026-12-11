@@ -9,7 +9,7 @@
     "salary_to": 350000,
     "currency": "RUB",
     "experience": "3–6 years",
-    "text": "AI Engineer (LLM Agents) — Logistic Plus\nWe build agents that reply to customers on behalf of managers, calculate delivery costs and create orders in our CRM.\n\nResponsibilities:\n— design and write AI agents in Python\n— connect tools to the agents: CRM, rate calculation, cargo tracking\n— build RAG over internal regulations and the rate table\n— set up answer quality evaluation and monitor token costs\n\nRequirements:\n— strong Python, asyncio, FastAPI\n— experience with LLM APIs: tool calling, structured output, streaming\n— RAG: document chunking, embeddings, vector search (pgvector or Qdrant)\n— PostgreSQL, Docker\n\nNice to have:\n— LangGraph\n— MCP servers\n— Langfuse or a similar tracing tool\n\nWe offer:\n— private health insurance\n— official employment under the Labor Code\n— two days a week in the office"
+    "text": "AI Engineer (LLM Agents) — Logistic Plus\nWe build agents that reply to customers on behalf of managers, calculate\ndelivery costs and create orders in our CRM.\n\nResponsibilities:\n— design and write AI agents in Python\n— connect tools to the agents: CRM, rate calculation, cargo tracking\n— build RAG over internal regulations and the rate table\n— set up answer quality evaluation and monitor token costs\n\nRequirements:\n— strong Python, asyncio, FastAPI\n— experience with LLM APIs: tool calling, structured output, streaming\n— RAG: document chunking, embeddings, vector search (pgvector or Qdrant)\n— PostgreSQL, Docker\n\nNice to have:\n— LangGraph\n— MCP servers\n— Langfuse or a similar tracing tool\n\nWe offer:\n— private health insurance\n— official employment under the Labor Code\n— two days a week in the office"
   },
   {
     "id": 2,
@@ -33,7 +33,7 @@
     "salary_to": 8000,
     "currency": "USD",
     "experience": "5+ years",
-    "text": "Senior AI Engineer — Global Routing Platform\nInternational product company. We build an AI layer on top of a logistics platform used by thousands of businesses.\n\nResponsibilities:\n— design and ship tool-using agents with state, retries and human-in-the-loop\n— build MCP servers on top of existing REST APIs\n— own RAG quality: chunking, hybrid search, reranking, citations\n— set up evals, tracing and cost/latency monitoring\n\nRequirements:\n— 5+ years of software engineering, Python as primary language\n— 2+ years shipping LLM-powered features to production\n— LangGraph or similar orchestration\n— Docker, CI/CD, cloud (GCP or AWS)\n— English B2+\n\nNice to have:\n— Go or TypeScript for backend services\n— experience with multi-agent systems\n\nWe offer:\n— contractor agreement, payment in USD\n— fully remote, flexible hours"
+    "text": "Senior AI Engineer — Global Routing Platform\nInternational product company. We build an AI layer on top of a logistics\nplatform used by thousands of businesses.\n\nResponsibilities:\n— design and ship tool-using agents with state, retries and human-in-the-loop\n— build MCP servers on top of existing REST APIs\n— own RAG quality: chunking, hybrid search, reranking, citations\n— set up evals, tracing and cost/latency monitoring\n\nRequirements:\n— 5+ years of software engineering, Python as primary language\n— 2+ years shipping LLM-powered features to production\n— LangGraph or similar orchestration\n— Docker, CI/CD, cloud (GCP or AWS)\n— English B2+\n\nNice to have:\n— Go or TypeScript for backend services\n— experience with multi-agent systems\n\nWe offer:\n— contractor agreement, payment in USD\n— fully remote, flexible hours"
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
     "salary_to": 320000,
     "currency": "RUB",
     "experience": "3–6 years",
-    "text": "AI Product Engineer — Scoring Tech\nA fintech product. We embed LLMs into the loan application review process: document parsing, decision explanations, an assistant for analysts.\n\nResponsibilities:\n— develop LLM features from prototype to production\n— write the backend in Python (FastAPI) and integrations with internal services\n— build pipelines that extract data from documents into a structured form\n— work with the product manager on quality metrics\n\nRequirements:\n— Python, FastAPI, PostgreSQL\n— experience with LLM APIs and structured output\n— understanding of how to evaluate the quality of model answers\n— Docker, Git\n\nNice to have:\n— fintech experience\n— knowledge of the requirements of 152-FZ (Russian personal data law)\n\nWe offer:\n— official employment under the Labor Code, accredited IT company\n— annual bonus"
+    "text": "AI Product Engineer — Scoring Tech\nA fintech product. We embed LLMs into the loan application review process:\ndocument parsing, decision explanations, an assistant for analysts.\n\nResponsibilities:\n— develop LLM features from prototype to production\n— write the backend in Python (FastAPI) and integrations with internal services\n— build pipelines that extract data from documents into a structured form\n— work with the product manager on quality metrics\n\nRequirements:\n— Python, FastAPI, PostgreSQL\n— experience with LLM APIs and structured output\n— understanding of how to evaluate the quality of model answers\n— Docker, Git\n\nNice to have:\n— fintech experience\n— knowledge of the requirements of 152-FZ (Russian personal data law)\n\nWe offer:\n— official employment under the Labor Code, accredited IT company\n— annual bonus"
   },
   {
     "id": 5,
@@ -57,7 +57,7 @@
     "salary_to": 300000,
     "currency": "RUB",
     "experience": "3–6 years",
-    "text": "LLM Platform Engineer (on-premise) — Promservice Digital\nWe deploy open-source models inside the company perimeter: the data never leaves it.\n\nResponsibilities:\n— deploy models with vLLM and Ollama\n— choose hardware and quantization for specific tasks\n— build a unified model API for internal teams\n— set up load monitoring and request queues\n\nRequirements:\n— Linux, Docker, Kubernetes\n— Python\n— understanding of how LLM inference works: batching, context, quantization\n— experience with GPU servers\n\nNice to have:\n— Go for services around inference\n— Prometheus, Grafana\n\nWe offer:\n— official employment under the Labor Code\n— relocation package"
+    "text": "LLM Platform Engineer (on-premise) — Promservice Digital\nWe deploy open-source models inside the company perimeter: the data never\nleaves it.\n\nResponsibilities:\n— deploy models with vLLM and Ollama\n— choose hardware and quantization for specific tasks\n— build a unified model API for internal teams\n— set up load monitoring and request queues\n\nRequirements:\n— Linux, Docker, Kubernetes\n— Python\n— understanding of how LLM inference works: batching, context, quantization\n— experience with GPU servers\n\nNice to have:\n— Go for services around inference\n— Prometheus, Grafana\n\nWe offer:\n— official employment under the Labor Code\n— relocation package"
   },
   {
     "id": 6,
@@ -69,7 +69,7 @@
     "salary_to": 270000,
     "currency": "RUB",
     "experience": "1–3 years",
-    "text": "AI Engineer (RAG, Document Search) — Law & Code Legal Bureau\nWe are building an assistant for lawyers: answers based on a database of contracts and case law, with links to sources.\n\nResponsibilities:\n— build and improve RAG over tens of thousands of documents\n— implement hybrid search and reranking\n— produce answers with references to specific document clauses\n— assemble test question sets and measure quality\n\nRequirements:\n— Python\n— experience with embeddings and vector databases\n— PostgreSQL, full-text search\n— careful handling of data\n\nNice to have:\n— Elasticsearch or OpenSearch\n— LangChain or LlamaIndex\n\nWe offer:\n— remote work from anywhere in Russia\n— paid training"
+    "text": "AI Engineer (RAG, Document Search) — Law & Code Legal Bureau\nWe are building an assistant for lawyers: answers based on a database of\ncontracts and case law, with links to sources.\n\nResponsibilities:\n— build and improve RAG over tens of thousands of documents\n— implement hybrid search and reranking\n— produce answers with references to specific document clauses\n— assemble test question sets and measure quality\n\nRequirements:\n— Python\n— experience with embeddings and vector databases\n— PostgreSQL, full-text search\n— careful handling of data\n\nNice to have:\n— Elasticsearch or OpenSearch\n— LangChain or LlamaIndex\n\nWe offer:\n— remote work from anywhere in Russia\n— paid training"
   },
   {
     "id": 7,
@@ -81,7 +81,7 @@
     "salary_to": 240000,
     "currency": "RUB",
     "experience": "1–3 years",
-    "text": "Python Developer, AI Assistant Team — Market-Online\nAn online store with a million orders a month. We are building a support assistant that checks order status and processes returns on its own.\n\nResponsibilities:\n— write the assistant backend in FastAPI\n— connect internal APIs to the assistant: orders, warehouse, returns\n— add protection against prompt injection and data leaks\n— optimize costs: caching, choosing the right model for the task\n\nRequirements:\n— Python, asyncio, FastAPI\n— PostgreSQL, Redis\n— understanding of LLM tool calling\n— Docker\n\nNice to have:\n— Kafka or RabbitMQ\n— experience with high-load systems\n\nWe offer:\n— private health insurance after the probation period\n— sports reimbursement"
+    "text": "Python Developer, AI Assistant Team — Market-Online\nAn online store with a million orders a month. We are building a support\nassistant that checks order status and processes returns on its own.\n\nResponsibilities:\n— write the assistant backend in FastAPI\n— connect internal APIs to the assistant: orders, warehouse, returns\n— add protection against prompt injection and data leaks\n— optimize costs: caching, choosing the right model for the task\n\nRequirements:\n— Python, asyncio, FastAPI\n— PostgreSQL, Redis\n— understanding of LLM tool calling\n— Docker\n\nNice to have:\n— Kafka or RabbitMQ\n— experience with high-load systems\n\nWe offer:\n— private health insurance after the probation period\n— sports reimbursement"
   },
   {
     "id": 8,
@@ -93,7 +93,7 @@
     "salary_to": 380000,
     "currency": "RUB",
     "experience": "3–6 years",
-    "text": "Go Developer (AI Infrastructure) — Gateway Labs\nWe build a language model gateway for other teams: limits, retries, caching, token accounting, routing between providers.\n\nResponsibilities:\n— write a high-load LLM gateway in Go\n— implement response streaming (SSE) through the gateway\n— calculate request costs per team and set limits\n— build fallbacks between model providers\n\nRequirements:\n— 3+ years of Go in production\n— concurrency, context, profiling\n— PostgreSQL, Redis\n— Kafka\n— understanding of how LLM APIs work\n\nNice to have:\n— experience with MCP\n— Python at a code-reading level\n\nWe offer:\n— fully remote work\n— official employment under the Labor Code"
+    "text": "Go Developer (AI Infrastructure) — Gateway Labs\nWe build a language model gateway for other teams: limits, retries, caching,\ntoken accounting, routing between providers.\n\nResponsibilities:\n— write a high-load LLM gateway in Go\n— implement response streaming (SSE) through the gateway\n— calculate request costs per team and set limits\n— build fallbacks between model providers\n\nRequirements:\n— 3+ years of Go in production\n— concurrency, context, profiling\n— PostgreSQL, Redis\n— Kafka\n— understanding of how LLM APIs work\n\nNice to have:\n— experience with MCP\n— Python at a code-reading level\n\nWe offer:\n— fully remote work\n— official employment under the Labor Code"
   },
   {
     "id": 9,
@@ -129,7 +129,7 @@
     "salary_to": 120000,
     "currency": "RUB",
     "experience": "up to 1 year",
-    "text": "AI Automation Specialist — Business Processes\nWe use neural networks to automate routine work in the sales and accounting departments of small businesses.\n\nResponsibilities:\n— build automation workflows in n8n\n— connect neural networks to spreadsheets, email and CRM\n— write prompts for client tasks\n\nRequirements:\n— experience with n8n, Make or Zapier\n— understanding of what APIs and webhooks are\n— ability to communicate with clients\n\nNice to have:\n— basic Python or JavaScript\n\nWe offer:\n— remote work\n— flexible schedule"
+    "text": "AI Automation Specialist — Business Processes\nWe use neural networks to automate routine work in the sales and accounting\ndepartments of small businesses.\n\nResponsibilities:\n— build automation workflows in n8n\n— connect neural networks to spreadsheets, email and CRM\n— write prompts for client tasks\n\nRequirements:\n— experience with n8n, Make or Zapier\n— understanding of what APIs and webhooks are\n— ability to communicate with clients\n\nNice to have:\n— basic Python or JavaScript\n\nWe offer:\n— remote work\n— flexible schedule"
   },
   {
     "id": 12,
@@ -141,7 +141,7 @@
     "salary_to": 320000,
     "currency": "RUB",
     "experience": "1–3 years",
-    "text": "AI Engineer (Evals & Quality) — Job Search Online\nThe team that evaluates the quality of LLM features in a product for job seekers and employers.\n\nResponsibilities:\n— build systems for evaluating model answers: test sets, LLM-as-judge, metrics\n— find quality regressions after prompt and model changes\n— help product teams choose the right model for the task\n\nRequirements:\n— Python, SQL\n— experience with LLMs: tool calling, structured output, agents\n— understanding of LLM quality evaluation methods\n— ability to assemble a dataset and carry out analysis\n\nNice to have:\n— LangGraph or LangChain\n— experience with open-source models\n\nWe offer:\n— your choice: remote or office\n— private health insurance from the first month"
+    "text": "AI Engineer (Evals & Quality) — Job Search Online\nThe team that evaluates the quality of LLM features in a product for job\nseekers and employers.\n\nResponsibilities:\n— build systems for evaluating model answers: test sets, LLM-as-judge, metrics\n— find quality regressions after prompt and model changes\n— help product teams choose the right model for the task\n\nRequirements:\n— Python, SQL\n— experience with LLMs: tool calling, structured output, agents\n— understanding of LLM quality evaluation methods\n— ability to assemble a dataset and carry out analysis\n\nNice to have:\n— LangGraph or LangChain\n— experience with open-source models\n\nWe offer:\n— your choice: remote or office\n— private health insurance from the first month"
   },
   {
     "id": 13,
@@ -153,7 +153,7 @@
     "salary_to": 220000,
     "currency": "RUB",
     "experience": "1–3 years",
-    "text": "Python Backend Developer (LLM Integrations) — EdTech Start\nAn online programming school. We are building an AI homework reviewer and an assistant for students.\n\nResponsibilities:\n— write a service that checks student code using an LLM\n— build an assistant that answers questions based on course materials\n— monitor the cost and speed of responses\n\nRequirements:\n— Python, FastAPI or Django\n— PostgreSQL\n— experience with LLM APIs\n— Docker\n\nNice to have:\n— Celery or task queues\n— EdTech experience\n\nWe offer:\n— fully remote work\n— free access to all courses"
+    "text": "Python Backend Developer (LLM Integrations) — EdTech Start\nAn online programming school. We are building an AI homework reviewer and an\nassistant for students.\n\nResponsibilities:\n— write a service that checks student code using an LLM\n— build an assistant that answers questions based on course materials\n— monitor the cost and speed of responses\n\nRequirements:\n— Python, FastAPI or Django\n— PostgreSQL\n— experience with LLM APIs\n— Docker\n\nNice to have:\n— Celery or task queues\n— EdTech experience\n\nWe offer:\n— fully remote work\n— free access to all courses"
   },
   {
     "id": 14,
@@ -177,7 +177,7 @@
     "salary_to": 3500,
     "currency": "EUR",
     "experience": "1–3 years",
-    "text": "AI Agent Developer for Sales — Leadogen\nEuropean B2B startup. Our agents research leads, enrich CRM records and draft personalized outreach.\n\nResponsibilities:\n— build research agents that browse company data and summarize it\n— integrate agents with HubSpot and internal tools\n— reduce hallucinations with structured outputs and validation\n\nRequirements:\n— Python\n— LLM APIs, tool calling\n— async programming\n— English B2\n\nNice to have:\n— LangGraph\n— experience with web scraping\n\nWe offer:\n— contract, payment in EUR\n— remote within ±3h of CET"
+    "text": "AI Agent Developer for Sales — Leadogen\nEuropean B2B startup. Our agents research leads, enrich CRM records and draft\npersonalized outreach.\n\nResponsibilities:\n— build research agents that browse company data and summarize it\n— integrate agents with HubSpot and internal tools\n— reduce hallucinations with structured outputs and validation\n\nRequirements:\n— Python\n— LLM APIs, tool calling\n— async programming\n— English B2\n\nNice to have:\n— LangGraph\n— experience with web scraping\n\nWe offer:\n— contract, payment in EUR\n— remote within ±3h of CET"
   },
   {
     "id": 16,
@@ -201,7 +201,7 @@
     "salary_to": 160000,
     "currency": "RUB",
     "experience": "up to 1 year",
-    "text": "Junior Go Developer — CloudSklad\nA warehouse system for e-commerce. We hire juniors and grow them within the team.\n\nResponsibilities:\n— write and maintain services in Go\n— cover code with tests\n— find your way around an existing codebase\n\nRequirements:\n— knowledge of Go at a pet-project level\n— understanding of HTTP and REST\n— SQL\n— Git\n\nNice to have:\n— Docker\n— experience with gRPC\n\nWe offer:\n— a mentor\n— training at the company's expense"
+    "text": "Junior Go Developer — CloudSklad\nA warehouse system for e-commerce. We hire juniors and grow them within the\nteam.\n\nResponsibilities:\n— write and maintain services in Go\n— cover code with tests\n— find your way around an existing codebase\n\nRequirements:\n— knowledge of Go at a pet-project level\n— understanding of HTTP and REST\n— SQL\n— Git\n\nNice to have:\n— Docker\n— experience with gRPC\n\nWe offer:\n— a mentor\n— training at the company's expense"
   },
   {
     "id": 18,
@@ -273,7 +273,7 @@
     "salary_to": 420000,
     "currency": "RUB",
     "experience": "5+ years",
-    "text": "Senior Python Developer — MedTech Platform\nTelemedicine: doctor appointments, online consultations, electronic medical records.\n\nResponsibilities:\n— design service architecture\n— own code quality in the team\n— implement LLM features: consultation transcription, suggestions for doctors\n\nRequirements:\n— 5+ years of Python\n— FastAPI, PostgreSQL, Redis, Kafka\n— microservice architecture\n— experience with LLM APIs will be a big plus\n\nNice to have:\n— knowledge of medical data requirements\n\nWe offer:\n— private health insurance\n— annual bonus"
+    "text": "Senior Python Developer — MedTech Platform\nTelemedicine: doctor appointments, online consultations, electronic medical\nrecords.\n\nResponsibilities:\n— design service architecture\n— own code quality in the team\n— implement LLM features: consultation transcription, suggestions for doctors\n\nRequirements:\n— 5+ years of Python\n— FastAPI, PostgreSQL, Redis, Kafka\n— microservice architecture\n— experience with LLM APIs will be a big plus\n\nNice to have:\n— knowledge of medical data requirements\n\nWe offer:\n— private health insurance\n— annual bonus"
   },
   {
     "id": 24,
@@ -297,7 +297,7 @@
     "salary_to": 230000,
     "currency": "RUB",
     "experience": "1–3 years",
-    "text": "Frontend Developer (React) — Market-Online\nWe build the interface of an online store and a support chat with an AI assistant.\n\nResponsibilities:\n— develop interfaces in React\n— build a chat with streaming assistant responses\n— optimize performance\n\nRequirements:\n— React, TypeScript\n— working with REST APIs\n— understanding of SSE or WebSocket\n\nNice to have:\n— Next.js\n\nWe offer:\n— private health insurance after the probation period"
+    "text": "Frontend Developer (React) — Market-Online\nWe build the interface of an online store and a support chat with an AI\nassistant.\n\nResponsibilities:\n— develop interfaces in React\n— build a chat with streaming assistant responses\n— optimize performance\n\nRequirements:\n— React, TypeScript\n— working with REST APIs\n— understanding of SSE or WebSocket\n\nNice to have:\n— Next.js\n\nWe offer:\n— private health insurance after the probation period"
   },
   {
     "id": 26,
@@ -345,7 +345,7 @@
     "salary_to": 260000,
     "currency": "RUB",
     "experience": "1–3 years",
-    "text": "Python Developer (Agents for Internal Processes) — StroyGroup Digital\nA construction holding. We automate document management and procurement with AI agents.\n\nResponsibilities:\n— write agents that parse cost estimates and contracts\n— connect agents to 1C and internal APIs\n— build RAG over regulatory documents\n\nRequirements:\n— Python\n— experience with LLM APIs\n— SQL\n— REST API, webhooks\n\nNice to have:\n— experience integrating with 1C\n— Ollama or vLLM\n\nWe offer:\n— official employment under the Labor Code\n— free lunches"
+    "text": "Python Developer (Agents for Internal Processes) — StroyGroup Digital\nA construction holding. We automate document management and procurement with AI\nagents.\n\nResponsibilities:\n— write agents that parse cost estimates and contracts\n— connect agents to 1C and internal APIs\n— build RAG over regulatory documents\n\nRequirements:\n— Python\n— experience with LLM APIs\n— SQL\n— REST API, webhooks\n\nNice to have:\n— experience integrating with 1C\n— Ollama or vLLM\n\nWe offer:\n— official employment under the Labor Code\n— free lunches"
   },
   {
     "id": 30,
@@ -357,6 +357,6 @@
     "salary_to": 7000,
     "currency": "USD",
     "experience": "3–6 years",
-    "text": "AI Engineer (MCP & Integrations) — DevTools Inc\nWe build developer tools. Our MCP servers connect AI assistants to code hosting, CI and issue trackers.\n\nResponsibilities:\n— build and maintain MCP servers in Go and TypeScript\n— handle auth, rate limits and multi-tenancy for MCP\n— work with customers integrating our tools into their agents\n\nRequirements:\n— strong backend experience (Go or TypeScript)\n— understanding of LLM tool calling and MCP\n— API design\n— English B2+\n\nNice to have:\n— open-source contributions\n\nWe offer:\n— payment in USD\n— remote"
+    "text": "AI Engineer (MCP & Integrations) — DevTools Inc\nWe build developer tools. Our MCP servers connect AI assistants to code\nhosting, CI and issue trackers.\n\nResponsibilities:\n— build and maintain MCP servers in Go and TypeScript\n— handle auth, rate limits and multi-tenancy for MCP\n— work with customers integrating our tools into their agents\n\nRequirements:\n— strong backend experience (Go or TypeScript)\n— understanding of LLM tool calling and MCP\n— API design\n— English B2+\n\nNice to have:\n— open-source contributions\n\nWe offer:\n— payment in USD\n— remote"
   }
 ]
