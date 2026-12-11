@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-`ai-career-assistant`: a learning project for an AI Engineering course. The target is an AI career assistant that parses job vacancies, compares them with a resume, writes cover letters and tracks applications. UI text, data and code comments are in Russian.
+`ai-career-assistant`: a learning project for an AI Engineering course. The target is an AI career assistant that parses job vacancies, compares them with a resume, writes cover letters and tracks applications. UI text, code comments, `data/vacancies.json` and `data/resume.md` are in English; `data/notes/` is still in Russian.
 
 The frontend (`web/`) is finished and the data (`data/`) is provided; the backend (`app/`) is built up over the course. At the time of writing `app/main.py` only serves the static frontend, and none of the `/api` endpoints below exist yet.
 

@@ -1,11 +1,11 @@
 const API = "/api";
 const $ = (id) => document.getElementById(id);
 
-const history = []; // весь диалог: [{role: "user" | "assistant", content: "..."}]
+const history = []; // the whole conversation: [{role: "user" | "assistant", content: "..."}]
 let busy = false;
-const STATUS = { sent: "Отправил", interview: "Собеседование", offer: "Оффер", rejected: "Отказ" };
+const STATUS = { sent: "Sent", interview: "Interview", offer: "Offer", rejected: "Rejected" };
 
-// ---------- Ошибки ----------
+// ---------- Errors ----------
 
 function showError(text) {
   $("error").textContent = text;
@@ -27,7 +27,7 @@ async function request(method, url, body) {
   return res.json();
 }
 
-// ---------- Вкладки ----------
+// ---------- Tabs ----------
 
 document.querySelectorAll(".tabs button").forEach((btn) => {
   btn.onclick = () => {
@@ -37,7 +37,7 @@ document.querySelectorAll(".tabs button").forEach((btn) => {
   };
 });
 
-// ---------- Вакансии ----------
+// ---------- Vacancies ----------
 
 function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -46,7 +46,7 @@ function escapeHtml(s) {
 async function loadVacancies() {
   try {
     const list = await request("GET", "/vacancies");
-    if (!Array.isArray(list)) throw new Error("GET /vacancies вернул не список");
+    if (!Array.isArray(list)) throw new Error("GET /vacancies did not return a list");
     $("vacancies").innerHTML = "";
     for (const v of list) {
       const li = document.createElement("li");
@@ -54,8 +54,8 @@ async function loadVacancies() {
         <div class="title">#${v.id} ${escapeHtml(v.title)}</div>
         <div class="meta">${escapeHtml(v.company)} · ${escapeHtml(v.salary)} · ${escapeHtml(v.format)} · ${escapeHtml(v.city)}</div>
         <div class="actions hidden">
-          <button data-act="analyze">Разобрать и сравнить с резюме</button>
-          <button data-act="ask">Обсудить в чате</button>
+          <button data-act="analyze">Analyze and compare with resume</button>
+          <button data-act="ask">Discuss in chat</button>
         </div>
         <div class="analysis hidden"></div>`;
       li.onclick = (e) => {
@@ -65,7 +65,7 @@ async function loadVacancies() {
       li.querySelector('[data-act="analyze"]').onclick = () => analyze(v.id, li.querySelector(".analysis"));
       li.querySelector('[data-act="ask"]').onclick = async () => {
         const full = await request("GET", `/vacancies/${v.id}`);
-        $("input").value = `Сравни эту вакансию с моим резюме, найди в базе похожие и напиши сопроводительное:\n\n${full.text}`;
+        $("input").value = `Compare this vacancy with my resume, find similar ones in the database and write a cover letter:\n\n${full.text}`;
         $("input").focus();
       };
       $("vacancies").appendChild(li);
@@ -77,44 +77,44 @@ async function loadVacancies() {
 
 async function analyze(id, box) {
   box.classList.remove("hidden");
-  box.textContent = "Разбираю…";
+  box.textContent = "Analyzing…";
   try {
     const full = await request("GET", `/vacancies/${id}`);
     const a = await request("POST", "/vacancies/analyze", { text: full.text });
     const cls = a.match.score >= 70 ? "good" : a.match.score >= 40 ? "mid" : "bad";
     const salary = a.salary_from || a.salary_to
-      ? `${a.salary_from ?? "?"}–${a.salary_to ?? "?"} ${a.currency ?? ""}` : "не указана";
+      ? `${a.salary_from ?? "?"}–${a.salary_to ?? "?"} ${a.currency ?? ""}` : "not specified";
     box.innerHTML = `
-      <div><span class="score ${cls}">${a.match.score}%</span> совпадение с резюме</div>
-      <div class="meta">Зарплата: ${escapeHtml(salary)} · Формат: ${escapeHtml(a.format ?? "—")}</div>
+      <div><span class="score ${cls}">${a.match.score}%</span> resume match</div>
+      <div class="meta">Salary: ${escapeHtml(salary)} · Format: ${escapeHtml(a.format ?? "—")}</div>
       <div class="chips">${a.skills.map((s) => `<span class="chip">${escapeHtml(s)}</span>`).join("")}</div>
-      <b>Сильные стороны</b><ul>${a.match.strengths.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ul>
-      <b>Чего не хватает</b><ul>${a.match.gaps.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ul>`;
+      <b>Strengths</b><ul>${a.match.strengths.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ul>
+      <b>Gaps</b><ul>${a.match.gaps.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ul>`;
   } catch (e) {
-    box.textContent = "Не получилось разобрать";
+    box.textContent = "Analysis failed";
     showError(e.message);
   }
 }
 
-// ---------- Отклики и резюме ----------
+// ---------- Applications and resume ----------
 
 async function loadApplications() {
   try {
     const list = await request("GET", "/applications");
-    if (!Array.isArray(list)) throw new Error("GET /applications вернул не список");
+    if (!Array.isArray(list)) throw new Error("GET /applications did not return a list");
     $("apps-count").textContent = list.length ? `(${list.length})` : "";
-    $("applications").innerHTML = list.length ? "" : '<li class="meta">Откликов пока нет. Попроси ассистента добавить.</li>';
+    $("applications").innerHTML = list.length ? "" : '<li class="meta">No applications yet. Ask the assistant to add one.</li>';
     for (const a of list) {
       const li = document.createElement("li");
       li.innerHTML = `
         <div class="title">${escapeHtml(a.company)}</div>
-        <div class="meta">${escapeHtml(a.position)}${a.vacancy_id ? " · вакансия #" + a.vacancy_id : ""}</div>
+        <div class="meta">${escapeHtml(a.position)}${a.vacancy_id ? " · vacancy #" + a.vacancy_id : ""}</div>
         <span class="status">${escapeHtml(STATUS[a.status] ?? a.status)}</span>
         ${a.note ? `<div class="note">${escapeHtml(a.note)}</div>` : ""}`;
       $("applications").appendChild(li);
     }
   } catch (e) {
-    // На ранних этапах курса этой ручки ещё нет — молча пропускаем 404.
+    // This endpoint doesn't exist in the early stages of the course, so silently ignore 404s.
     if (!String(e.message).includes("404")) showError(e.message);
   }
 }
@@ -128,7 +128,7 @@ async function loadResume() {
   }
 }
 
-// ---------- Чат ----------
+// ---------- Chat ----------
 
 function addBubble(role, text = "") {
   $("messages").querySelector(".hint")?.remove();
@@ -152,7 +152,7 @@ function addTool(event) {
 }
 
 function render(text) {
-  // Минимальная разметка: экранируем HTML и делаем **жирный**.
+  // Minimal markup: escape HTML and render **bold**.
   return escapeHtml(text.trim()).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
 }
 
@@ -167,8 +167,8 @@ async function send(text) {
   history.push({ role: "user", content: text });
   addBubble("user", text);
 
-  let bubble = null;   // текущий пузырь ассистента
-  let answer = "";     // весь текст ответа — пойдёт в историю
+  let bubble = null;   // current assistant bubble
+  let answer = "";     // full answer text, goes into the history
   let lastTool = null;
 
   try {
@@ -178,9 +178,9 @@ async function send(text) {
       body: JSON.stringify({ messages: history }),
     });
     if (!res.ok) throw new Error(`POST /chat → ${res.status}: ${await res.text()}`);
-    if (!res.body) throw new Error("Сервер не вернул поток");
+    if (!res.body) throw new Error("The server did not return a stream");
 
-    // Читаем Server-Sent Events: строки вида "data: {...}", разделённые пустой строкой.
+    // Read Server-Sent Events: lines like "data: {...}" separated by a blank line.
     const reader = res.body.getReader();
     const decoder = new TextDecoder();
     let buffer = "";
@@ -207,7 +207,7 @@ async function send(text) {
           scrollDown();
         } else if (event.type === "tool_call") {
           bubble?.classList.remove("typing");
-          bubble = null; // после инструмента ответ продолжится в новом пузыре
+          bubble = null; // after a tool call the answer continues in a new bubble
           lastTool = addTool(event);
         } else if (event.type === "tool_result") {
           if (lastTool) lastTool.querySelector("pre").textContent = event.output;
@@ -222,7 +222,7 @@ async function send(text) {
   } finally {
     bubble?.classList.remove("typing");
     if (answer.trim()) history.push({ role: "assistant", content: answer.trim() });
-    else history.pop(); // ответа не было — убираем вопрос, чтобы история не сломалась
+    else history.pop(); // no answer: drop the question so the history stays valid
     busy = false;
     $("send").disabled = false;
   }

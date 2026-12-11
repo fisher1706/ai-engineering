@@ -1,30 +1,30 @@
-# Алексей Смирнов — Backend-разработчик
+# Alexey Smirnov — Backend Developer
 
-Москва · готов к удалёнке и гибриду · английский B1
+Moscow · open to remote and hybrid · English B1
 
-## О себе
-Backend-разработчик, 2 года коммерческого опыта. Пишу на Python и Go. Последние полгода делаю LLM-фичи в рабочем проекте и в пет-проектах, хочу перейти в AI-инженерию.
+## About
+Backend developer with 2 years of commercial experience. I write Python and Go. For the past six months I have been building LLM features in a production project at work and in pet projects, and I want to move into AI engineering.
 
-## Опыт
+## Experience
 
-**Python-разработчик — «Доставка Сейчас»** (2025 — сейчас)
-- Писал API на FastAPI для сервиса курьерской доставки, PostgreSQL, Redis.
-- Сделал бота поддержки: отвечает на вопросы о статусе заказа через LLM API с tool calling.
-- Перевёл тяжёлые задачи в очередь на Celery, время ответа API упало с 900 до 150 мс.
+**Python Developer — Dostavka Seychas** (2025 — present)
+- Built a FastAPI API for a courier delivery service, using PostgreSQL and Redis.
+- Built a support bot that answers order status questions through an LLM API with tool calling.
+- Moved heavy tasks to a Celery queue, cutting API response time from 900 to 150 ms.
 
-**Junior Go-разработчик — «ЛогистикСофт»** (2024 — 2025)
-- Поддерживал микросервисы на Go: учёт складов, gRPC, PostgreSQL.
-- Писал тесты, участвовал в код-ревью.
+**Junior Go Developer — LogisticSoft** (2024 — 2025)
+- Maintained Go microservices: warehouse accounting, gRPC, PostgreSQL.
+- Wrote tests and took part in code reviews.
 
-## Навыки
-Python, FastAPI, asyncio · Go · PostgreSQL, Redis · Docker · Celery, RabbitMQ · Git · LLM API (tool calling, structured output, стриминг) · базовый RAG на pgvector
+## Skills
+Python, FastAPI, asyncio · Go · PostgreSQL, Redis · Docker · Celery, RabbitMQ · Git · LLM API (tool calling, structured output, streaming) · basic RAG with pgvector
 
-## Пет-проекты
-- **Ассистент по документации** — RAG по документации FastAPI: нарезка, эмбеддинги, pgvector, ответы со ссылками.
-- **Трекер откликов** — сервис на Go для учёта откликов на вакансии.
+## Pet Projects
+- **Documentation Assistant** — RAG over the FastAPI documentation: chunking, embeddings, pgvector, answers with source links.
+- **Application Tracker** — a Go service for tracking job applications.
 
-## Образование
-НИУ ВШЭ, факультет компьютерных наук, бакалавриат (2021–2025)
+## Education
+HSE University, Faculty of Computer Science, Bachelor's degree (2021–2025)
 
-## Ожидания
-от 250 000 ₽ на руки, или от $3 500 на валютной удалёнке
+## Expectations
+from ₽250,000 per month take-home, or from $3,500 for remote work paid in foreign currency
