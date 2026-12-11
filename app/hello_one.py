@@ -1,5 +1,5 @@
 from anthropic import Anthropic
-from anthropic.types import UserMessageParam
+from anthropic.types import TextBlock, UserMessageParam
 from dotenv import load_dotenv
 
 
@@ -20,7 +20,7 @@ response = client.messages.create(
 
 
 for block in response.content:
-    if block.type == "text":
+    if isinstance(block, TextBlock):
         print(block.text)
 
 
